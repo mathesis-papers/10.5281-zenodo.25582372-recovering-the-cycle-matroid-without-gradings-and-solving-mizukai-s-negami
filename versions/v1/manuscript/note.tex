@@ -1,0 +1,363 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Recovering the cycle matroid without gradings and solving Mizukai's Negami comparison problem},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Graph polynomials and cycle matroids; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Recovering the cycle matroid without gradings\\
+and solving Mizukai's Negami comparison problem}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Mizukai's Open comparison problem (arXiv:2609.05936v2, Section 10, p. 7) by distinguishing the algebras of de Mier's seven-vertex pair (2003, Figure A.2) through kernels of multiplication. The graphs have equal Negami polynomials, but their triangles cover eleven and twelve edges. Over every field the algebras remain nonisomorphic after both gradings are forgotten. In fact, for any finite loopless graph, the longest nonzero products in the maximal ideal recover the cycle matroid, including all parallel multiplicities.
+\end{abstract}
+
+\section{The comparison problem}
+Mizukai \cite[\S10, p.~7]{M} poses the following \emph{Open comparison problem}.
+\begin{quote}
+\textquotedblleft Find two loopless graphs with equal Negami polynomials whose algebras
+$N(G)$ are nonisomorphic as rank/edge-bigraded algebras, or prove an
+appropriate determination theorem.\textquotedblright
+\end{quote}
+We show that de Mier's graphs \cite[Theorem~A.1(1) and Figure~A.2,
+pp.~101--102]{D} give such a pair over every field. Even an ungraded
+isomorphism would preserve the cycle matroid up to relabeling.
+
+Let $X=(V,E)$ be a finite loopless graph, possibly with parallel edges.
+For $A\subseteq E$ let $k(A)$ count the components of
+$(V,A)$, including isolated vertices, and put $\rho(A)=|V|-k(A)$.
+For indeterminates $t,x,y$ we use Negami's polynomial \cite[Theorem~1.3]{N} in the
+normalization of \cite[\S3, (1), p.~2]{M},
+\[
+ f(X;t,x,y)=\sum_{A\subseteq E}t^{k(A)}x^{|A|}y^{|E|-|A|}.
+\]
+Over a field $F$, form the commutative algebra
+$B_X=F[z_e:e\in E]/(z_e^2:e\in E)$.
+Filter it by $\mathcal F_{-1}=0$ and, for $p\ge0$, by the span
+$\mathcal F_p$ of the squarefree monomials $z_A=\prod_{e\in A}z_e$
+with $\rho(A)\le p$. Mizukai's algebra
+$N(X)=\bigoplus_{p\ge0}\mathcal F_p/\mathcal F_{p-1}$
+has basis $u_A$, the classes of $z_A$ in rank $\rho(A)$, with
+$u_\varnothing=1$ and $\deg u_A=(\rho(A),|A|)$
+\cite[Definition~9.1 and Lemma~9.2, p.~5]{M}. In particular,
+\begin{equation}\label{mul}
+ u_Au_B=
+ \begin{cases}
+ u_{A\cup B}& A\cap B=\varnothing\ \text{and }\rho(A\cup B)=\rho(A)+\rho(B),\\
+ 0&\text{otherwise}.
+ \end{cases}
+\end{equation}
+
+\newpage
+\section{Recovering the cycle matroid}
+The cycle matroid has ground set $E$ and independent sets the forests.
+Its bases are the maximal forests, and its circuits are the minimal
+dependent sets, including pairs of parallel edges. Mizukai
+\cite[Proposition~10.1, p.~7]{M} recovers the matroid from marked
+singleton classes. With both gradings there is a short way to dispense
+with the markings. Write $N_{p,q}$ for the component of bidegree $(p,q)$.
+By \eqref{mul}, the product of singleton classes on a forest is its
+basis vector. A repeated edge or a cycle gives zero. Hence
+\[
+ \bigoplus_d N_{d,d}\ \cong\
+ F[x_e:e\in E]\big/\Big((x_e^2:e\in E)+
+     \big(\prod_{e\in C}x_e:C\text{ a circuit}\big)\Big).
+\]
+The surviving monomials correspond bijectively to the forest basis. Gubeladze's theorem
+\cite[Theorem~3.1 and Example~3.6]{Gub} recovers the simplicial complex
+from its Stanley--Reisner ring modulo the variable squares. Here the
+complex consists of the forests and every singleton is a face.
+
+Without the gradings, we must first find an intrinsic substitute for
+the diagonal. The last nonzero power of the maximal ideal supplies one.
+
+\begin{theorem}\label{recover}
+For finite loopless graphs $X,Y$ and any field $F$, the following
+conditions are equivalent.
+\begin{enumerate}\renewcommand{\labelenumi}{(\roman{enumi})}
+\item Mizukai's algebras $N(X),N(Y)$ are isomorphic as $F$-algebras.
+\item Some bijection between the edge sets of $X$ and $Y$ preserves
+forests in both directions.
+\item The algebras are isomorphic preserving rank and edge degree.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+A forest-preserving bijection preserves ranks, since the rank of a set
+is the largest size of a forest in it. Relabeling the subset basis in
+\eqref{mul} gives (iii), as in \cite[Proposition~10.1]{M}, and (iii)
+implies (i). We prove that (i) implies (ii).
+
+In $N(X)$ the span $\mathfrak m$ of the $u_A$ with $A\ne\varnothing$ is the unique
+maximal ideal \cite[Theorem~9.4, p.~6]{M}. Put $r=\rho(E)$.
+Every nonempty subset has positive rank, so $\mathfrak m^{r+1}=0$.
+A maximal forest gives a nonzero product of $r$ singletons. Thus $r$
+is intrinsic, with $\mathfrak m^0=N(X)$. If $r=0$ both graphs are
+edgeless. Otherwise multiplication gives a symmetric multilinear map
+\begin{equation}\label{top}
+ \mu:U^r\longrightarrow\mathfrak m^r,\qquad
+ U=\mathfrak m/\{a\in\mathfrak m:a\mathfrak m^{r-1}=0\}.
+\end{equation}
+The denominator annihilates any product of the other $r-1$ factors.
+An isomorphism preserves both spaces and intertwines these maps.
+
+\medskip
+\noindent\emph{Which products survive?}
+All $u_A$ of rank at least two vanish in $U$ by rank additivity.
+The rank-one sets $A$ are the nonempty subsets of single parallel
+classes, where parallel edges have the same endpoints. Their images
+form a basis of $U$. Indeed, extend one edge of $A$ to a maximal
+forest and multiply by the other $r-1$ singleton classes. This sends
+$u_A$ to a nonzero basis vector. Every surviving term has support
+disjoint from the fixed factors, so deleting those factors from the
+output recovers the input set. Thus no coefficient of rank one can
+cancel in this test.
+
+Let $I$ index this basis. Call an $r$-subset of $I$ a block if its
+product is nonzero. By \eqref{mul}, a block chooses one nonempty
+subset from each of $r$ distinct parallel classes whose representatives
+form a maximal forest. Its product records their union, which splits
+uniquely by class. Consequently the block products form a basis of
+$\mathfrak m^r$. All other basis tuples, including repetitions, give zero.
+
+\medskip
+\noindent\emph{Why the blocks are intrinsic.}
+We give an elementary argument that also works in characteristic two.
+Use indices $J$ for the corresponding basis for $Y$. Let $P$ be the
+matrix of the induced isomorphism on $U$, with rows in $J$ and columns
+in $I$, and write $Q=P^{-1}$. Choose a bijection $\sigma:I\to J$
+with $Q_{i,\sigma(i)}\ne0$ for every $i$, using a nonzero determinant term.
+
+For $i\in I$ let $E_i$ project onto coordinate $i$ and $L_i$ onto
+the span of the block products containing $i$, along the remaining
+block products. For $v_1,\ldots,v_r\in U$ we have
+\begin{equation}\label{proj}
+ \sum_{j=1}^r\mu(v_1,\ldots,E_i v_j,\ldots,v_r)
+   =L_i\mu(v_1,\ldots,v_r).
+\end{equation}
+On basis tuples with zero product every term vanishes. On a block
+exactly one term survives if it contains $i$, and none otherwise.
+Multilinearity gives the formula. Transporting \eqref{proj} to $Y$
+replaces $E_i$ by $T=P E_i Q$ and $L_i$ by its conjugate under the
+isomorphism on the last powers. In particular the sum still vanishes
+on every tuple with zero product.
+
+Suppose $P_{xi}\ne0$ and put $y=\sigma(i)$. Any target block $B$
+containing $x$ but missing $y$ stays a block on replacing $x$ by $y$.
+Otherwise apply the preceding zero identity to that modified tuple.
+The coefficient of the original block product can come only from
+changing $y$ back to $x$. It equals $T_{xy}=P_{xi}Q_{iy}\ne0$,
+a contradiction.
+
+For a source block $S$, expand the product of its images. Since it is
+nonzero, some term gives a target block $\{x_i:i\in S\}$ with
+$P_{x_i i}\ne0$. The arrows $x_i\to\sigma(i)$ form disjoint paths and
+cycles because both lists have distinct entries. Cycles leave the set
+unchanged. On each path apply the replacements from the last arrow
+backwards, so that the destination is vacant at every step. This gives
+the block $\sigma(S)$. The two block counts equal the respective
+dimensions of the last powers, so all target blocks occur.
+
+\medskip
+\noindent\emph{Recovering multiplicities.}
+Two distinct indices never occur together in a block exactly when
+they come from the same parallel class, since two nonparallel edges
+extend to a maximal forest. A class of $s$ edges contributes $2^s-1$
+indices, determining $s$. Match the original edges arbitrarily within
+corresponding classes. A set is a forest exactly when it uses each
+class at most once and its classes occur together in a block. This
+proves (ii).
+\end{proof}
+
+The block argument gives more than existence. Every nonzero
+determinant term of $Q$ matches the blocks. For comparison, when
+$r\ge2$, Gubeladze's Theorem~3.1 \cite{Gub} also gives existence
+directly. Form the symmetric algebra on $U$ and quotient by the ideal
+generated by the kernel of $\operatorname{Sym}^r U\to\mathfrak m^r$
+induced by \eqref{top}. In the rank-one basis the kernel is spanned
+by all degree-$r$ monomials except the blocks, since block products are
+independent. The ideal is monomial and contains no variable, so the
+theorem gives a permutation identifying the two ideals and hence their
+degree-$r$ exceptions.
+
+\section{A direct test using shortest cycles}
+For fixed vertex and edge counts, $f$ determines the dimensions of all
+bigraded pieces and of the corresponding socle pieces
+\cite[Proposition~9.3 and Corollary~9.5, pp.~5--6]{M}.
+To distinguish the pair below it suffices to use a single
+multiplication map. This also gives a direct way to locate the
+shortest cycles inside the bigraded algebra.
+
+\begin{theorem}\label{inc}
+Let $X$ be a finite simple graph of finite girth $g$, and let $F$ be
+any field. In Mizukai's algebra $N(X)$, write $N_{p,q}$ for the piece
+of rank $p$ and edge degree $q$. Multiplication
+$N_{1,1}\times N_{g-1,g}\to N_{g,g+1}$ determines the incidence of
+edges with shortest cycles up to relabeling. The nonzero multipliers
+in $N_{g-1,g}$ with $g$-dimensional kernel on $N_{1,1}$ are precisely
+the nonzero multiples of individual shortest-cycle classes.
+\end{theorem}
+
+\begin{proof}
+A forest has rank equal to its size and a set containing a cycle has
+smaller rank. Hence the girth $g$ is the least $q$ with some
+$N_{p,q}\ne0$ for $p<q$. The basis of $W=N_{g-1,g}$ consists exactly
+of $u_C$ for shortest cycles $C$, regarded as edge sets. Write
+$U=N_{1,1}$ and $u_e=u_{\{e\}}$ for $e\in E$.
+
+\newpage
+\noindent For $0\ne w=\sum_C b_Cu_C$ in $W$ let $K(w)$ be the kernel of
+multiplication by $w$ from $U$ to $N_{g,g+1}$. We claim
+\begin{equation}\label{kernel}
+ K(w)=\operatorname{span}_F\{u_e:e\in\bigcap_{C:\,b_C\ne0} C\}.
+\end{equation}
+Indeed, a shortest cycle has no chord, since a chord would give a
+shorter cycle. By simplicity every edge $e$ outside $C$ therefore
+joins distinct components of $(V,C)$. The set $C\cup\{e\}$ has rank
+$g$ and contains exactly one cycle, namely $C$. It determines both
+$C$ and $e$. By \eqref{mul}, for $a=\sum_e a_eu_e$ the product is
+\[
+ aw=\sum_C\sum_{e\notin C}a_eb_Cu_{C\cup\{e\}}.
+\]
+All displayed basis elements are distinct. Thus $aw=0$ precisely when
+every edge with $a_e\ne0$ belongs to every cycle with $b_C\ne0$.
+
+By \eqref{kernel}, the lines $Fw$ with $\dim K(w)=g$ are exactly the
+lines $Fu_C$, since two different $g$-sets intersect in fewer than $g$
+edges. An algebra isomorphism preserving both degrees carries $K(w)$
+onto the corresponding kernel for the image of $w$. It therefore
+matches these distinguished lines between the two algebras.
+
+For any subfamily $S$ of the recovered lines, the dimension of the
+intersection of their kernels counts the edges common to all cycles in
+$S$. For $S=\varnothing$ take the intersection to be $U$.
+In decreasing order of $|S|$, subtract the counts already obtained for
+each strict superset of $S$ to get the number of edges lying in
+\emph{exactly} the cycles of $S$. Assigning that many edges to each
+$S$ reconstructs the incidence relation. In particular,
+\begin{equation}\label{union}
+ \dim_F\Bigl(\sum_{0\ne w\in W}K(w)\Bigr)=
+ \Bigl|\bigcup_{C} C\Bigr|,
+\end{equation}
+since the sum contains each $K(u_C)$ and \eqref{kernel} puts every
+summand in their span.
+\end{proof}
+
+\section{De Mier's pair on seven vertices}
+In de Mier's Figure~A.2 \cite[p.~102]{D}, label the vertices from
+top to bottom and left to right within each row. The left drawing
+has labels $5,6,4,1,0,2,3$ and the right one $3,2,1,0,4,6,5$.
+De Mier proves equality of their Tutte polynomials. We compare the
+Negami polynomials directly.
+
+\begin{theorem}\label{pair}
+On vertices $0,\ldots,6$, write $ij$ for the edge $\{i,j\}$ and put
+\[
+ D=\{01,02,03,04,06,12,13,15,16,23,24,45\}.
+\]
+The graphs $G$ and $H$ with edge sets $D\cup\{46\}$ and $D\cup\{35\}$,
+respectively, have identical Negami polynomials. Over every field $F$
+their Mizukai algebras $N(G)$ and $N(H)$ are nonisomorphic as
+$F$-algebras, even without the rank and edge gradings.
+\end{theorem}
+
+\begin{proof}
+Both graphs are simple and connected, since $0$ is adjacent to all other
+vertices except $5$, which is adjacent to $1$. Subsets omitting the
+added edge agree term by term in the two polynomials. For subsets
+containing it, contract that edge, keeping all other edges distinct.
+The following maps label the six contracted vertices.
+\[
+\begin{array}{c|ccccccc}
+\text{original vertex}&0&1&2&3&4&5&6\\\hline
+G/46&3&0&2&4&1&5&1\\
+H/35&0&1&2&3&4&3&5
+\end{array}
+\]
+In each row the image multiset of $D$ is
+\[
+ 01,\ 02,\ 03,\ 04,\ 05,\ 12,\ 13,\ 13,\ 15,\ 23,\ 24,\ 34.
+\]
+Match corresponding edges, using either bijection for the two copies of
+$13$. Contracting a selected edge preserves the component count and
+reduces the selected size by one on both sides. The matching thus gives
+a bijection preserving all three exponents.
+
+Write $ijk$ for a triangle on vertices $i,j,k$. The common graph has
+the four triangles in the complete graph on $0,1,2,3$, together with
+$016$ and $024$. Indeed, $5$ has nonadjacent neighbors $1,4$, and
+after removing $5$ the neighbor pairs of $6$ and $4$ are $0,1$ and
+$0,2$. The endpoints of $46$ have just $0$ as a common neighbor in
+$D$, and those of $35$ have just $1$. Thus $G$ adds $046$ and $H$
+adds $135$. The uncovered edges are $15,45$ in $G$ and $45$ in $H$.
+Formula \eqref{union} with $g=3$ gives dimensions $11$ and $12$,
+respectively. This excludes a bigraded isomorphism.
+Theorem~\ref{recover} now excludes every $F$-algebra isomorphism.
+\end{proof}
+
+
+\begin{corollary}\label{leaves}
+For every integer $n\ge7$ there are two connected simple graphs on $n$
+vertices with equal Negami polynomials whose ungraded Mizukai algebras
+are nonisomorphic over every field.
+\end{corollary}
+\begin{proof}
+Attach $n-7$ new leaves to vertex $0$ of each graph in
+Theorem~\ref{pair}. Selecting a leaf edge contributes a factor $x$.
+Omitting it creates an isolated vertex and contributes $ty$. Thus
+each leaf multiplies both polynomials by $x+ty$. The triangle unions
+are unchanged, so the same distinction applies.
+\end{proof}
+
+\begingroup\raggedright
+\paragraph{Verification.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/d3975355c496a0115f3b2c64578ea7f319b28516/D5/S3/Combinatorics/Graph/Polynomials/Mizukai/GraphCertificates.lean}{\texttt{GraphCertificates.lean}},
+\texttt{graph\_negami\_eq} proves polynomial equality and
+\texttt{gCertificate}, \texttt{hCertificate}, \texttt{gCovered} and
+\texttt{hCovered} give the triangle data.
+\href{https://github.com/the-omega-institute/trureturing/blob/d3975355c496a0115f3b2c64578ea7f319b28516/D5/S3/Combinatorics/Graph/Polynomials/Mizukai/RankFiltration.lean}{\texttt{RankFiltration.lean}}
+constructs the rank quotients and their product.
+In \href{https://github.com/the-omega-institute/trureturing/blob/d3975355c496a0115f3b2c64578ea7f319b28516/D5/S3/Combinatorics/Graph/Polynomials/Mizukai/OpenComparison.lean}{\texttt{OpenComparison.lean}},
+\texttt{mizukai\_open\_comparison} proves polynomial equality and the
+rank/edge-bigraded distinction in Theorem~\ref{pair} over arbitrary
+fields. Theorems~\ref{recover} and~\ref{inc}, the ungraded conclusion
+and Corollary~\ref{leaves} have written proofs.
+The accompanying \texttt{check.py} compares all spanning subsets and
+the nonzero edge--triangle products for the pair.
+
+\begin{thebibliography}{9}
+\bibitem{D} Anna de Mier Vinu\'e, \href{https://web.mat.upc.edu/anna.de.mier/tesidina4.pdf}{\emph{Graphs and matroids determined by their Tutte polynomials}},
+doctoral thesis, Universitat Polit\`ecnica de Catalunya (2003).
+\bibitem{Gub} Joseph Gubeladze, \emph{The isomorphism problem for commutative
+monoid rings}, J. Pure Appl. Algebra \textbf{129} (1998), 35--65.
+\href{https://doi.org/10.1016/S0022-4049(97)00063-7}{doi:10.1016/S0022-4049(97)00063-7}.
+\bibitem{M} Iwao Mizukai, \emph{The Negami Polynomial and Broken-Circuit
+Stanley--Reisner Rings}, \href{https://arxiv.org/abs/2609.05936v2}{arXiv:2609.05936v2}
+(12 October 2026).
+\bibitem{N} Seiya Negami, \emph{Polynomial invariants of graphs},
+Trans. Amer. Math. Soc. \textbf{299} (1987), 601--622.
+\href{https://doi.org/10.1090/S0002-9947-1987-0869224-1}{doi:10.1090/S0002-9947-1987-0869224-1}.
+\end{thebibliography}
+\endgroup
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

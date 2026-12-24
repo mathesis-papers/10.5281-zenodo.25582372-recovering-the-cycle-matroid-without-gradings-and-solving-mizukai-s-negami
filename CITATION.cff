@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Recovering the cycle matroid without gradings and solving Mizukai's Negami comparison problem"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-23"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/mizukai-2026-negami-open-comparison?version=1"
+license: "CC-BY-4.0"

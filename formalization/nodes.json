@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mizukai-2026-negami-open-comparison:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d3975355c496a0115f3b2c64578ea7f319b28516",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3975355c496a0115f3b2c64578ea7f319b28516/D5/S3/Combinatorics/Graph/Polynomials/Mizukai/OpenComparison.lean"
+      },
+      "lineage": "collected:mizukai-2026-negami-open-comparison:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mizukai-2026-negami-open-comparison",
+      "scope": "in_scope",
+      "statement": "For finite loopless graphs $X,Y$ and any field $F$, the following\nconditions are equivalent.\n\\begin{enumerate}\\renewcommand{\\labelenumi}{(\\roman{enumi})}\n\\item Mizukai's algebras $N(X),N(Y)$ are isomorphic as $F$-algebras.\n\\item Some bijection between the edge sets of $X$ and $Y$ preserves\nforests in both directions.\n\\item The algebras are isomorphic preserving rank and edge degree.\n\\end{enumerate}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recovering the cycle matroid without gradings and solving Mizukai's Negami comparison problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "mizukai-2026-negami-open-comparison"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:mizukai-2026-negami-open-comparison:1:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d3975355c496a0115f3b2c64578ea7f319b28516",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3975355c496a0115f3b2c64578ea7f319b28516/D5/S3/Combinatorics/Graph/Polynomials/Mizukai/OpenComparison.lean"
+      },
+      "lineage": "collected:mizukai-2026-negami-open-comparison:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mizukai-2026-negami-open-comparison",
+      "scope": "in_scope",
+      "statement": "Let $X$ be a finite simple graph of finite girth $g$, and let $F$ be\nany field. In Mizukai's algebra $N(X)$, write $N_{p,q}$ for the piece\nof rank $p$ and edge degree $q$. Multiplication\n$N_{1,1}\\times N_{g-1,g}\\to N_{g,g+1}$ determines the incidence of\nedges with shortest cycles up to relabeling. The nonzero multipliers\nin $N_{g-1,g}$ with $g$-dimensional kernel on $N_{1,1}$ are precisely\nthe nonzero multiples of individual shortest-cycle classes.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recovering the cycle matroid without gradings and solving Mizukai's Negami comparison problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "mizukai-2026-negami-open-comparison"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:mizukai-2026-negami-open-comparison:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d3975355c496a0115f3b2c64578ea7f319b28516",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3975355c496a0115f3b2c64578ea7f319b28516/D5/S3/Combinatorics/Graph/Polynomials/Mizukai/OpenComparison.lean"
+      },
+      "lineage": "collected:mizukai-2026-negami-open-comparison:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mizukai-2026-negami-open-comparison",
+      "scope": "in_scope",
+      "statement": "On vertices $0,\\ldots,6$, write $ij$ for the edge $\\{i,j\\}$ and put\n\\[\n D=\\{01,02,03,04,06,12,13,15,16,23,24,45\\}.\n\\]\nThe graphs $G$ and $H$ with edge sets $D\\cup\\{46\\}$ and $D\\cup\\{35\\}$,\nrespectively, have identical Negami polynomials. Over every field $F$\ntheir Mizukai algebras $N(G)$ and $N(H)$ are nonisomorphic as\n$F$-algebras, even without the rank and edge gradings.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recovering the cycle matroid without gradings and solving Mizukai's Negami comparison problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "mizukai-2026-negami-open-comparison"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:mizukai-2026-negami-open-comparison:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d3975355c496a0115f3b2c64578ea7f319b28516",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3975355c496a0115f3b2c64578ea7f319b28516/D5/S3/Combinatorics/Graph/Polynomials/Mizukai/OpenComparison.lean"
+      },
+      "lineage": "collected:mizukai-2026-negami-open-comparison:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mizukai-2026-negami-open-comparison",
+      "scope": "in_scope",
+      "statement": "For every integer $n\\ge7$ there are two connected simple graphs on $n$\nvertices with equal Negami polynomials whose ungraded Mizukai algebras\nare nonisomorphic over every field.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recovering the cycle matroid without gradings and solving Mizukai's Negami comparison problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "mizukai-2026-negami-open-comparison"
+    }
+  ]
+}

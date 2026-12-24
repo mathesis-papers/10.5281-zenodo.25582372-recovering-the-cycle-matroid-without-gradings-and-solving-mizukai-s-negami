@@ -5,13 +5,15 @@
 We answer Mizukai's Open comparison problem (arXiv:2609.05936v2, Section 10, p. 7) by distinguishing the algebras of de Mier's seven-vertex pair (2003, Figure A.2) through kernels of multiplication. The graphs have equal Negami polynomials, but their triangles cover eleven and twelve edges. Over every field the algebras remain nonisomorphic after both gradings are forgotten. In fact, for any finite loopless graph, the longest nonzero products in the maximal ideal recover the cycle matroid, including all parallel multiplicities.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25582373](https://doi.org/10.5281/zenodo.25582373)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25582372](https://doi.org/10.5281/zenodo.25582372)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [mizukai-2026-negami-open-comparison](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mizukai-2026-negami-open-comparison?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Recovering the cycle matroid without gradings and solving Mizukai's Negami comparison problem. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mizukai-2026-negami-open-comparison?version=1
+Haobo Ma, Wenlin Zhang (2026). Recovering the cycle matroid without gradings and solving Mizukai's Negami comparison problem. Mathesis, version 1. https://doi.org/10.5281/zenodo.25582373
 
 ## Statement progress
 
